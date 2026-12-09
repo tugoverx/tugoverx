@@ -1,180 +1,173 @@
+<!--
+  TUGULDUR / SIGNATURE PROFILE — EDITION 03
+  Designed for GitHub Flavored Markdown. No JS, no external font dependencies,
+  no fabricated commit charts or fake statistics. Hero graphics are custom SVGs.
+-->
+
 <div align="center">
 
-<img src="assets/banner.svg" alt="Tuguldur Sakhiya | Software engineer | Design. Engineer. Ship." width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img src="assets/hero-dark.svg" width="100%" alt="Tuguldur Sakhiya. Full-stack software engineer. Experimental geometric technical monogram.">
+</picture>
 
-**Full-stack software engineer · Creative developer · Open-source builder**
+<sub><b>ENGINEERED FOR FUNCTION. DESIGNED TO FEEL DIFFERENT.</b></sub>
 
-*Building useful systems, thoughtful interfaces, and software worth using.*
+<br><br>
 
-[Portfolio projects](#03--selected-work) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/tuguldursakhiya/) &nbsp;·&nbsp; [Email](mailto:tuguldur.js83@gmail.com)
+[**Selected work**](#02--selected-work) &nbsp; / &nbsp; [**Experience**](#01--experience) &nbsp; / &nbsp; [**Technical profile**](#03--technical-profile) &nbsp; / &nbsp; [**Contact**](#lets-build-something-worth-using)
 
 </div>
 
 <br>
 
-### 01 / The engineer
-
-I'm **Tuguldur Sakhiya**, a Computer Science & Information Engineering graduate of **Tamkang University**, based in Ulaanbaatar, Mongolia.
-
-I work across the stack, from responsive frontends to backend APIs, databases, real-time applications, and AI integrations. I like taking a rough concept through design, development, testing, and deployment.
-
-**What I gravitate toward:** full-stack systems, intelligent tools, productivity software, browser extensions, and expressive interfaces.
-
-> Design with intention. Engineer with discipline. Ship what matters.
-
-### 02 / Production experience
-
-**Web Developer Intern · [VIA Technologies](https://www.viatech.com/)**  
-`Sep 2025 – Mar 2026` · Taiwan
-
-- Independently designed, developed, and deployed **two public-facing production websites**: [VIA ESG](https://esg.viatech.com/) and [Brillify](https://brillify.com/).
-- Worked with **PHP, JavaScript, HTML, CSS**, and a CMS-based architecture to deliver responsive experiences and reusable components.
-- Collaborated with stakeholders on requirements, visual design, implementation, and launch.
-
-<div align="center">
-
-<a href="https://esg.viatech.com/"><img src="https://img.shields.io/badge/PRODUCTION-VIA%20ESG-1f2937?style=for-the-badge&labelColor=0d1117" alt="VIA ESG production website"></a>
-&nbsp;
-<a href="https://brillify.com/"><img src="https://img.shields.io/badge/PRODUCTION-BRILLIFY-1f2937?style=for-the-badge&labelColor=0d1117" alt="Brillify production website"></a>
-
-</div>
-
-### 03 / Selected work
-
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="63%" valign="top">
 
-#### [MindDeck](https://github.com/Tuguldurs526/MindDeck)
+### About
 
-**AI-powered learning, built end to end.**
+I'm **Tuguldur Sakhiya**, a full-stack software developer and Computer Science & Information Engineering graduate from **Tamkang University**.
 
-Study-material-to-flashcard generation, document processing, authenticated decks, and spaced repetition. Evaluated with **30+ students and professors** according to my project testing.
+I take ideas from initial concept to working software: web products, backend services, intelligent learning tools, real-time systems, and experimental interfaces. I care about the details people notice **and** the engineering they never see.
 
-`Next.js` `TypeScript` `Express` `MongoDB`
-
-[Repository](https://github.com/Tuguldurs526/MindDeck) · [Web app](https://minddeck-smoky.vercel.app/)
-
-</td>
-<td width="50%" valign="top">
-
-#### [BRAT/STAGE](https://github.com/Tuguldurs526/brat-stage-spicetify)
-
-**Spotify lyrics, reimagined as a cinematic canvas.**
-
-Fullscreen synchronized lyrics, kinetic typography, color systems, and configurable music-video backdrops for Spicetify and SpotiKit.
-
-`JavaScript` `Spicetify` `SpotiKit`
-
-[Repository](https://github.com/Tuguldurs526/brat-stage-spicetify) · [Install](https://spotikit.com/install/Tuguldurs526/brat-stage-spicetify)
+**Based in** Ulaanbaatar, Mongolia  
+**Previously** Web Developer Intern at VIA Technologies, Taiwan
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="37%" valign="top">
 
-#### [Liquid Chrome](https://github.com/Tuguldurs526/liquid-glass-spicetify)
+### Focus
 
-**A metallic-glass design system for Spotify.**
-
-Custom Spicetify theme with adjustable materials, color schemes, and a live appearance studio.
-
-`CSS` `JavaScript` `UI customization`
-
-[Repository](https://github.com/Tuguldurs526/liquid-glass-spicetify)
-
-</td>
-<td width="50%" valign="top">
-
-#### [Tugo Weather](https://github.com/Tuguldurs526/chrome-weather-extension)
-
-**A weather forecast without the clutter.**
-
-Published Chrome extension with city search, current conditions, five-day forecasts, temperature unit switching, and locally stored preferences.
-
-`React` `TypeScript` `Vite` `Manifest V3`
-
-[Repository](https://github.com/Tuguldurs526/chrome-weather-extension) · [Chrome Web Store](https://chromewebstore.google.com/detail/kelfigfhomnnebheemdoobjedlcbohfa)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### [SigmaTimer](https://github.com/Tuguldurs526/sigmatimer)
-
-**Focused work, synchronized.**
-
-A Pomodoro and productivity project. My CV documents cross-device real-time timer work and classroom testing; the public repository currently represents an earlier prototype and needs additional setup polish.
-
-`JavaScript` `Node.js` `Express` `MongoDB`
-
-[Repository](https://github.com/Tuguldurs526/sigmatimer)
-
-</td>
-<td width="50%" valign="top">
-
-#### ThingRanker
-
-**Less endless scrolling. More useful comparisons.**
-
-A pairwise ranking application developed with PHP and MySQL, using Bayesian/Elo-style ranking logic. Tested with **20+ classmates** according to my CV.
-
-`PHP` `MySQL` `Ranking algorithms`
-
-[Live project](https://ranker.jacklucksack.com/)
+`FULL-STACK ENGINEERING`  
+`PRODUCT DEVELOPMENT`  
+`AI INTEGRATIONS`  
+`CREATIVE INTERFACES`  
+`REAL-TIME SYSTEMS`
 
 </td>
 </tr>
 </table>
 
-### 04 / Engineering toolkit
+## 01 / Experience
 
-**Languages**  
-`TypeScript` · `JavaScript` · `PHP` · `Python` · `Java` · `C/C++`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/experience-light.svg">
+  <img src="assets/experience-dark.svg" width="100%" alt="Professional experience at VIA Technologies: two public production websites, VIA ESG and Brillify.">
+</picture>
 
-**Frontend & experiences**  
-`React` · `Next.js` · `HTML/CSS` · `Tailwind CSS` · `Chrome Extensions`
+**Web Developer Intern** · **VIA Technologies** · Sep 2025 – Mar 2026
 
-**Backend & data**  
-`Node.js` · `Express` · `REST APIs` · `WebSockets` · `MySQL` · `MongoDB`
+Independently built and deployed two live websites with a CMS architecture and custom **PHP, JavaScript, HTML, and CSS**. Worked directly with stakeholders to translate business requirements into responsive layouts and reusable components.
 
-**Cloud & workflow**  
-`Vercel` · `Render` · `Docker` · `Git` · `AWS`
+**[VIA ESG](https://esg.viatech.com/)** &nbsp; / &nbsp; **[Brillify](https://brillify.com/)**
 
-<div align="center">
+## 02 / Selected work
 
-<img src="https://skillicons.dev/icons?i=ts,js,python,php,react,nextjs,nodejs,express,mongodb,mysql,docker,git,vercel,aws&perline=7" alt="Selected tools and technologies" />
+<div align="center"><sub>AN INDEX OF THINGS BUILT, NOT THINGS PROMISED.</sub></div>
 
-</div>
+<br>
 
-### 05 / Background & impact
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/minddeck-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/minddeck-light.svg">
+  <img src="assets/minddeck-dark.svg" width="100%" alt="MindDeck project illustration: AI flashcards and spaced-repetition learning.">
+</picture>
 
-- **B.Sc., Computer Science & Information Engineering** — Tamkang University, Taiwan (`2022–2026`)
+**[MINDDECK](https://github.com/Tuguldurs526/MindDeck)** &nbsp; / &nbsp; AI-assisted learning platform
+
+A full-stack study platform that turns source material into flashcards, organizes decks, and schedules reviews through spaced repetition. Built across web, API, database, and AI integrations. Tested with **30+ students and professors** as reported in my graduation project.
+
+`Next.js` · `TypeScript` · `Express` · `MongoDB` · `AI APIs`  
+[Source code](https://github.com/Tuguldurs526/MindDeck) · [Live deployment](https://minddeck-smoky.vercel.app/)
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/brat-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/brat-light.svg">
+  <img src="assets/brat-dark.svg" width="100%" alt="BRAT/STAGE project illustration: acid-green cinematic full-screen typography.">
+</picture>
+
+**[BRAT/STAGE](https://github.com/Tuguldurs526/brat-stage-spicetify)** &nbsp; / &nbsp; Immersive Spotify lyrics
+
+Full-screen lyrics with animated word reveals, tailored typography, reactive palettes, and configurable backdrops. Developed for **Spicetify** and **SpotiKit**.
+
+`JavaScript` · `Spotify customization` · `UI engineering`  
+[Source code](https://github.com/Tuguldurs526/brat-stage-spicetify) · [SpotiKit installation](https://spotikit.com/install/Tuguldurs526/brat-stage-spicetify)
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/liquid-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/liquid-light.svg">
+  <img src="assets/liquid-dark.svg" width="100%" alt="Liquid Chrome project illustration: chrome-like iridescent rings on an interface panel.">
+</picture>
+
+**[LIQUID CHROME](https://github.com/Tuguldurs526/liquid-glass-spicetify)** &nbsp; / &nbsp; Interface and material design
+
+A Spicetify theme combining metallic surfaces, glass effects, adjustable color schemes, and a live appearance studio. Designed to be visually expressive and genuinely configurable.
+
+`CSS` · `JavaScript` · `Theming systems`  
+[Source code](https://github.com/Tuguldurs526/liquid-glass-spicetify)
+
+### More work
+
+| Project | Engineering focus | Explore |
+| :--- | :--- | :--- |
+| **Tugo Weather** | Published Chrome extension; location search, forecasts, locally stored API preferences | [GitHub](https://github.com/Tuguldurs526/chrome-weather-extension) · [Chrome Web Store](https://chromewebstore.google.com/detail/kelfigfhomnnebheemdoobjedlcbohfa) |
+| **SigmaTimer** | Pomodoro productivity and cross-device timer work; public repo is an early prototype | [GitHub](https://github.com/Tuguldurs526/sigmatimer) |
+| **ThingRanker** | PHP / MySQL pairwise ranking using Bayesian/Elo-inspired logic | [Project link](https://ranker.jacklucksack.com/) |
+
+## 03 / Technical profile
+
+<table>
+<tr><td width="25%"><b>Languages</b></td><td>TypeScript, JavaScript, PHP, Python, Java, C/C++</td></tr>
+<tr><td><b>Frontend</b></td><td>React, Next.js, HTML/CSS, Tailwind CSS, browser extensions</td></tr>
+<tr><td><b>Backend</b></td><td>Node.js, Express, PHP, REST APIs, WebSockets</td></tr>
+<tr><td><b>Data</b></td><td>MongoDB, MySQL</td></tr>
+<tr><td><b>Delivery</b></td><td>Vercel, Render, Docker, Git, AWS</td></tr>
+</table>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/method-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/method-light.svg">
+  <img src="assets/method-dark.svg" width="100%" alt="Five-stage engineering practice: discover, design, build, ship, refine.">
+</picture>
+
+### Education & recognition
+
+- **B.Sc. in Computer Science & Information Engineering**, Tamkang University, Taiwan · 2022–2026
 - **Microsoft Certified: Azure AI Fundamentals (AI-900)**
-- **Mongolia Presidential Scholarship 2100** — full undergraduate scholarship for study abroad
-- **Taiwan Ministry of Education Scholarship** — selected among 12 Mongolian students in 2022
-- **Nonprofit director, Byatskhan Laa** — helped coordinate programs reaching **200+** children and people with disabilities
-- **Founder / leader, Altruistic volunteer club** — coordinated **30–45** volunteers in community projects
+- **Presidential Scholarship of Mongolia 2100**, full undergraduate scholarship to study abroad
+- **Taiwan Ministry of Education Scholarship**, selected among 12 Mongolian students in 2022
 
-### 06 / GitHub activity
+<details>
+<summary><b>Beyond software / Leadership & community</b></summary>
+<br>
 
-<div align="center">
+I previously served as director of the **Byatskhan Laa** nonprofit and led the **Altruistic** volunteer club. Our activities supported more than **200 children and people with disabilities**, and I coordinated a team of **30–45 volunteers** through outreach and educational projects.
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tuguldurs526&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity" width="97%" />
+The same principle carries into my software work: build something useful, take ownership, and follow through.
 
-</div>
+</details>
 
-<sub>GitHub activity is live data, not a simulated contribution calendar. Not every private or professional project appears on GitHub.</sub>
+## 04 / Build log
+
+My public GitHub activity is available in the [native contribution timeline](https://github.com/Tuguldurs526?tab=overview) and in the commit history of each project. Some professional work is hosted outside my personal GitHub account.
+
+My projects, commits, and release histories are the record of that work.
 
 ---
 
 <div align="center">
 
-**I build because ideas deserve to exist outside a notebook.**
+### LET'S BUILD SOMETHING WORTH USING.
 
-[GitHub](https://github.com/Tuguldurs526) · [LinkedIn](https://www.linkedin.com/in/tuguldursakhiya/) · [Get in touch](mailto:tuguldur.js83@gmail.com)
+**[GitHub](https://github.com/Tuguldurs526)** &nbsp; / &nbsp; **[LinkedIn](https://www.linkedin.com/in/tuguldursakhiya/)** &nbsp; / &nbsp; **[Email](mailto:tuguldur.js83@gmail.com)**
 
-<sub>© Tuguldur Sakhiya · Design. Engineer. Ship.</sub>
+<sub>TUGULDUR SAKHIYA &nbsp; © 2026 &nbsp; / &nbsp; DESIGN. ENGINEER. SHIP.</sub>
 
 </div>
